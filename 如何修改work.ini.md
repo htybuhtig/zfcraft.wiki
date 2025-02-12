@@ -1,4 +1,5 @@
 这是work.ini
+## 展示
 ![image](https://github.com/user-attachments/assets/56ba0039-a356-4096-82ed-4794e0b4defb)
 ```
 4 0 0 0 5 4
@@ -11,6 +12,7 @@
 0 0 0 5 7 2
 -1
 ```
+## 编码方式
 它是怎么编码的呢
 
 第1列：格子左上角的物品的id
@@ -46,5 +48,5 @@
 4 4 4 4 1
 5 5 5 5 1
 ```
-###### 最后修改
-https://github.com/htybuhtig/zfcraft/releases/tag/20250212-2
+
+最后修改https://github.com/htybuhtig/zfcraft/releases/tag/20250212-2
